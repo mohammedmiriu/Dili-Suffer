@@ -1,0 +1,6 @@
+{
+  "name": "DILI SURFER",
+  "description": "A high-octane 3D Subway Surfers-style endless runner starring the DLICOM robot mascot dashing along futuristic subway rails, dodging trains and barriers, collecting data cubes and powerups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
